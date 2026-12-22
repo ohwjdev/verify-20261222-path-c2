@@ -26,6 +26,9 @@
             <application xml:id="app-uploaded-encoding">
                <name xml:id="name-2">Uploaded encoding</name>
             </application>
+            <application xml:id="app-mei-friend">
+               <name>mei-friend</name>
+            </application>
          </appInfo>
       </encodingDesc>
       <manifestationList xml:id="manifestationList-1">
@@ -114,6 +117,14 @@
             </respStmt>
             <changeDesc>
                <p>Set the score definition (P0007)</p>
+            </changeDesc>
+         </change>
+         <change n="11" isodate="2026-12-22">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Encoding of T0001 accepted.</p>
             </changeDesc>
          </change>
       </revisionDesc>
