@@ -108,6 +108,14 @@
                <p>Set the repeats and endings (P0005)</p>
             </changeDesc>
          </change>
+         <change n="10" isodate="2026-12-22">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Set the score definition (P0007)</p>
+            </changeDesc>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="music-1">
@@ -3351,7 +3359,15 @@
                   </ending>
                </section>
                <section xml:id="section-1-2" n="2" label="Walzer 2 B">
-                  <scoreDef xml:id="scoredef-change-1"/>
+                  <scoreDef xml:id="scoredef-change-1" keysig="2f">
+                     <staffGrp xml:id="scoredef-change-1-staffGrp-1">
+                        <staffDef xml:id="scoredef-change-1-staffDef-1" n="7" keysig="1f"/>
+                        <staffDef xml:id="scoredef-change-1-staffDef-2" n="8" keysig="1f"/>
+                        <staffDef xml:id="scoredef-change-1-staffDef-3" n="9" keysig="1f"/>
+                        <staffDef xml:id="scoredef-change-1-staffDef-4" n="11" keysig="0"/>
+                        <staffDef xml:id="scoredef-change-1-staffDef-5" n="12" keysig="0"/>
+                     </staffGrp>
+                  </scoreDef>
                   <scoreDef xml:id="s191rr6v">
                      <staffGrp xml:id="staffGrp-2">
                         <staffDef xml:id="s14w0e9x" n="7" keysig="3f"/>
