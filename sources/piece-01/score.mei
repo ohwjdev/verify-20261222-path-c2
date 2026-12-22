@@ -44,30 +44,47 @@
       <facsimile xml:id="facsimile-1">
          <surface xml:id="surface-1" n="1" ulx="0" uly="0" lrx="2550" lry="3301">
             <graphic xml:id="graphic-1" target="../img/01.jpg" width="2550" height="3301"/>
-            <zone xml:id="zone-1-1" type="measure" n="1" ulx="48" uly="58" lrx="370" lry="3301"/>
-            <zone xml:id="zone-1-2" type="measure" n="2" ulx="270" uly="55" lrx="590" lry="3301"/>
-            <zone xml:id="zone-1-3" type="measure" n="3" ulx="494" uly="59" lrx="784" lry="3301"/>
-            <zone xml:id="zone-1-4" type="measure" n="4" ulx="698" uly="56" lrx="999" lry="3301"/>
-            <zone xml:id="zone-1-5" type="measure" n="5" ulx="909" uly="65" lrx="1200" lry="3301"/>
-            <zone xml:id="zone-1-6" type="measure" n="6" ulx="1113" uly="90" lrx="1411" lry="3301"/>
-            <zone xml:id="zone-1-7" type="measure" n="7" ulx="1323" uly="152" lrx="1605" lry="3301"/>
-            <zone xml:id="zone-1-8" type="measure" n="8" ulx="1501" uly="178" lrx="1825" lry="3301"/>
+            <zone xml:id="zone-1-1" type="measure" n="0" ulx="48" uly="58" lrx="324" lry="3301"/>
+            <zone xml:id="zone-1-2" type="measure" n="1" ulx="324" uly="55" lrx="540" lry="3301"/>
+            <zone xml:id="zone-1-3" type="measure" n="2" ulx="494" uly="59" lrx="784" lry="3301"/>
+            <zone xml:id="zone-1-4" type="measure" n="3" ulx="698" uly="56" lrx="999" lry="3301"/>
+            <zone xml:id="zone-1-5" type="measure" n="4" ulx="909" uly="65" lrx="1200" lry="3301"/>
+            <zone xml:id="zone-1-6" type="measure" n="5" ulx="1113" uly="90" lrx="1411" lry="3301"/>
+            <zone xml:id="zone-1-7" type="measure" n="6" ulx="1323" uly="152" lrx="1605" lry="3301"/>
+            <zone xml:id="zone-1-8" type="measure" n="7" ulx="1501" uly="178" lrx="1825" lry="3301"/>
+            <zone xml:id="zone-1-9" type="measure" n="8" ulx="1779" uly="172" lrx="1979" lry="3245"/>
+            <zone xml:id="zone-1-10" type="measure" n="9" ulx="1979" uly="172" lrx="2180" lry="3245"/>
+            <zone xml:id="zone-1-11" type="measure" n="10" ulx="2190" uly="172" lrx="2390" lry="3245"/>
          </surface>
          <surface xml:id="surface-2" n="2" ulx="0" uly="0" lrx="2550" lry="3301">
             <graphic xml:id="graphic-2" target="../img/02.jpg" width="2550" height="3301"/>
-            <zone xml:id="zone-2-1" type="measure" n="9" ulx="50" uly="35" lrx="440" lry="3301"/>
-            <zone xml:id="zone-2-2" type="measure" n="10" ulx="382" uly="29" lrx="638" lry="3301"/>
-            <zone xml:id="zone-2-3" type="measure" n="11" ulx="583" uly="39" lrx="807" lry="3301"/>
-            <zone xml:id="zone-2-4" type="measure" n="12" ulx="756" uly="54" lrx="936" lry="3270"/>
-            <zone xml:id="zone-2-5" type="measure" n="13" ulx="878" uly="16" lrx="1143" lry="3301"/>
-            <zone xml:id="zone-2-6" type="measure" n="14" ulx="1078" uly="40" lrx="1302" lry="3272"/>
+            <zone xml:id="zone-2-1" type="measure" n="11" ulx="50" uly="35" lrx="440" lry="3301"/>
+            <zone xml:id="zone-2-2" type="measure" n="12" ulx="382" uly="29" lrx="638" lry="3301"/>
+            <zone xml:id="zone-2-3" type="measure" n="13" ulx="583" uly="39" lrx="807" lry="3301"/>
+            <zone xml:id="zone-2-4" type="measure" n="14" ulx="756" uly="54" lrx="936" lry="3270"/>
+            <zone xml:id="zone-2-5" type="measure" n="15" ulx="878" uly="16" lrx="1143" lry="3301"/>
+            <zone xml:id="zone-2-6" type="measure" n="16" ulx="1078" uly="40" lrx="1302" lry="3272"/>
+            <zone xml:id="zone-2-7" type="measure" n="17" ulx="1285" uly="111" lrx="1440" lry="3235"/>
+            <zone xml:id="zone-2-8" type="measure" n="18" ulx="1455" uly="111" lrx="1563" lry="3245"/>
+            <zone xml:id="zone-2-9" type="measure" n="19" ulx="1573" uly="111" lrx="1830" lry="3235"/>
+            <zone xml:id="zone-2-10" type="measure" n="20" ulx="1841" uly="111" lrx="2015" lry="3235"/>
+            <zone xml:id="zone-2-11" type="measure" n="21" ulx="2015" uly="111" lrx="2190" lry="3235"/>
+            <zone xml:id="zone-2-12" type="measure" n="22" ulx="2190" uly="111" lrx="2365" lry="3235"/>
          </surface>
          <surface xml:id="surface-3" n="3" ulx="0" uly="0" lrx="2550" lry="3301">
             <graphic xml:id="graphic-3" target="../img/03.jpg" width="2550" height="3301"/>
-            <zone xml:id="zone-3-1" type="measure" n="15" ulx="50" uly="54" lrx="430" lry="3301"/>
-            <zone xml:id="zone-3-2" type="measure" n="16" ulx="889" uly="131" lrx="1117" lry="2361"/>
-            <zone xml:id="zone-3-3" type="measure" n="17" ulx="1064" uly="118" lrx="1290" lry="2334"/>
-            <zone xml:id="zone-3-4" type="measure" n="18" ulx="1239" uly="135" lrx="1471" lry="2357"/>
+            <zone xml:id="zone-3-1" type="measure" n="23" ulx="50" uly="54" lrx="430" lry="3301"/>
+            <zone xml:id="zone-3-2" type="measure" n="24" ulx="416" uly="119" lrx="607" lry="3228"/>
+            <zone xml:id="zone-3-3" type="measure" n="25" ulx="622" uly="119" lrx="781" lry="3228"/>
+            <zone xml:id="zone-3-4" type="measure" n="26" ulx="792" uly="119" lrx="905" lry="3228"/>
+            <zone xml:id="zone-3-5" type="measure" n="27" ulx="889" uly="131" lrx="1117" lry="3228"/>
+            <zone xml:id="zone-3-6" type="measure" n="28" ulx="1064" uly="118" lrx="1290" lry="3228"/>
+            <zone xml:id="zone-3-7" type="measure" n="29" ulx="1239" uly="135" lrx="1471" lry="3228"/>
+            <zone xml:id="zone-3-8" type="measure" n="30" ulx="1486" uly="119" lrx="1655" lry="3228"/>
+            <zone xml:id="zone-3-9" type="measure" n="31" ulx="1655" uly="119" lrx="1825" lry="3228"/>
+            <zone xml:id="zone-3-10" type="measure" n="32" ulx="1825" uly="119" lrx="1995" lry="3228"/>
+            <zone xml:id="zone-3-11" type="measure" n="33" ulx="2015" uly="119" lrx="2165" lry="3228"/>
+            <zone xml:id="zone-3-12" type="measure" n="34" ulx="2175" uly="119" lrx="2298" lry="3228"/>
          </surface>
       </facsimile>
       <body xml:id="body-1">
@@ -78,7 +95,256 @@
                      <staffDef xml:id="staffDef-1" n="1" lines="5" clef.shape="G" clef.line="2" meter.count="4" meter.unit="4"/>
                   </staffGrp>
                </scoreDef>
-               <section xml:id="section-1"></section>
+               <section xml:id="section-1">
+                  <pb xml:id="pb-1" n="1" facs="#surface-1"/>
+                  <measure xml:id="measure-1" n="0" metcon="false" facs="#zone-1-1">
+                     <staff xml:id="staff-1" n="1">
+                        <layer xml:id="layer-1" n="1">
+                           <mRest xml:id="mRest-1"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-2" n="1" facs="#zone-1-2">
+                     <staff xml:id="staff-2" n="1">
+                        <layer xml:id="layer-2" n="1">
+                           <mRest xml:id="mRest-2"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-3" n="2" facs="#zone-1-3">
+                     <staff xml:id="staff-3" n="1">
+                        <layer xml:id="layer-3" n="1">
+                           <mRest xml:id="mRest-3"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-4" n="3" facs="#zone-1-4">
+                     <staff xml:id="staff-4" n="1">
+                        <layer xml:id="layer-4" n="1">
+                           <mRest xml:id="mRest-4"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-5" n="4" facs="#zone-1-5">
+                     <staff xml:id="staff-5" n="1">
+                        <layer xml:id="layer-5" n="1">
+                           <mRest xml:id="mRest-5"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-6" n="5" facs="#zone-1-6">
+                     <staff xml:id="staff-6" n="1">
+                        <layer xml:id="layer-6" n="1">
+                           <mRest xml:id="mRest-6"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-7" n="6" facs="#zone-1-7">
+                     <staff xml:id="staff-7" n="1">
+                        <layer xml:id="layer-7" n="1">
+                           <mRest xml:id="mRest-7"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-8" n="7" facs="#zone-1-8">
+                     <staff xml:id="staff-8" n="1">
+                        <layer xml:id="layer-8" n="1">
+                           <mRest xml:id="mRest-8"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-9" n="8" facs="#zone-1-9">
+                     <staff xml:id="staff-9" n="1">
+                        <layer xml:id="layer-9" n="1">
+                           <mRest xml:id="mRest-9"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-10" n="9" facs="#zone-1-10">
+                     <staff xml:id="staff-10" n="1">
+                        <layer xml:id="layer-10" n="1">
+                           <mRest xml:id="mRest-10"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-11" n="10" facs="#zone-1-11">
+                     <staff xml:id="staff-11" n="1">
+                        <layer xml:id="layer-11" n="1">
+                           <mRest xml:id="mRest-11"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <pb xml:id="pb-2" n="2" facs="#surface-2"/>
+                  <measure xml:id="measure-12" n="11" facs="#zone-2-1">
+                     <staff xml:id="staff-12" n="1">
+                        <layer xml:id="layer-12" n="1">
+                           <mRest xml:id="mRest-12"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-13" n="12" facs="#zone-2-2">
+                     <staff xml:id="staff-13" n="1">
+                        <layer xml:id="layer-13" n="1">
+                           <mRest xml:id="mRest-13"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-14" n="13" facs="#zone-2-3">
+                     <staff xml:id="staff-14" n="1">
+                        <layer xml:id="layer-14" n="1">
+                           <mRest xml:id="mRest-14"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-15" n="14" facs="#zone-2-4">
+                     <staff xml:id="staff-15" n="1">
+                        <layer xml:id="layer-15" n="1">
+                           <mRest xml:id="mRest-15"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-16" n="15" facs="#zone-2-5">
+                     <staff xml:id="staff-16" n="1">
+                        <layer xml:id="layer-16" n="1">
+                           <mRest xml:id="mRest-16"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-17" n="16" facs="#zone-2-6">
+                     <staff xml:id="staff-17" n="1">
+                        <layer xml:id="layer-17" n="1">
+                           <mRest xml:id="mRest-17"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-18" n="17" facs="#zone-2-7">
+                     <staff xml:id="staff-18" n="1">
+                        <layer xml:id="layer-18" n="1">
+                           <mRest xml:id="mRest-18"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-19" n="18" facs="#zone-2-8">
+                     <staff xml:id="staff-19" n="1">
+                        <layer xml:id="layer-19" n="1">
+                           <mRest xml:id="mRest-19"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-20" n="19" facs="#zone-2-9">
+                     <staff xml:id="staff-20" n="1">
+                        <layer xml:id="layer-20" n="1">
+                           <mRest xml:id="mRest-20"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-21" n="20" facs="#zone-2-10">
+                     <staff xml:id="staff-21" n="1">
+                        <layer xml:id="layer-21" n="1">
+                           <mRest xml:id="mRest-21"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-22" n="21" facs="#zone-2-11">
+                     <staff xml:id="staff-22" n="1">
+                        <layer xml:id="layer-22" n="1">
+                           <mRest xml:id="mRest-22"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-23" n="22" facs="#zone-2-12">
+                     <staff xml:id="staff-23" n="1">
+                        <layer xml:id="layer-23" n="1">
+                           <mRest xml:id="mRest-23"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <pb xml:id="pb-3" n="3" facs="#surface-3"/>
+                  <measure xml:id="measure-24" n="23" facs="#zone-3-1">
+                     <staff xml:id="staff-24" n="1">
+                        <layer xml:id="layer-24" n="1">
+                           <mRest xml:id="mRest-24"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-25" n="24" facs="#zone-3-2">
+                     <staff xml:id="staff-25" n="1">
+                        <layer xml:id="layer-25" n="1">
+                           <mRest xml:id="mRest-25"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-26" n="25" facs="#zone-3-3">
+                     <staff xml:id="staff-26" n="1">
+                        <layer xml:id="layer-26" n="1">
+                           <mRest xml:id="mRest-26"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-27" n="26" facs="#zone-3-4">
+                     <staff xml:id="staff-27" n="1">
+                        <layer xml:id="layer-27" n="1">
+                           <mRest xml:id="mRest-27"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-28" n="27" facs="#zone-3-5">
+                     <staff xml:id="staff-28" n="1">
+                        <layer xml:id="layer-28" n="1">
+                           <mRest xml:id="mRest-28"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-29" n="28" facs="#zone-3-6">
+                     <staff xml:id="staff-29" n="1">
+                        <layer xml:id="layer-29" n="1">
+                           <mRest xml:id="mRest-29"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-30" n="29" facs="#zone-3-7">
+                     <staff xml:id="staff-30" n="1">
+                        <layer xml:id="layer-30" n="1">
+                           <mRest xml:id="mRest-30"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-31" n="30" facs="#zone-3-8">
+                     <staff xml:id="staff-31" n="1">
+                        <layer xml:id="layer-31" n="1">
+                           <mRest xml:id="mRest-31"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-32" n="31" facs="#zone-3-9">
+                     <staff xml:id="staff-32" n="1">
+                        <layer xml:id="layer-32" n="1">
+                           <mRest xml:id="mRest-32"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-33" n="32" facs="#zone-3-10">
+                     <staff xml:id="staff-33" n="1">
+                        <layer xml:id="layer-33" n="1">
+                           <mRest xml:id="mRest-33"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-34" n="33" facs="#zone-3-11">
+                     <staff xml:id="staff-34" n="1">
+                        <layer xml:id="layer-34" n="1">
+                           <mRest xml:id="mRest-34"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-35" n="34" facs="#zone-3-12">
+                     <staff xml:id="staff-35" n="1">
+                        <layer xml:id="layer-35" n="1">
+                           <mRest xml:id="mRest-35"/>
+                        </layer>
+                     </staff>
+                  </measure>
+               </section>
             </score>
          </mdiv>
       </body>
