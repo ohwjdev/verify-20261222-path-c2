@@ -84,6 +84,14 @@
                <p>Set the repeats and endings (P0004)</p>
             </changeDesc>
          </change>
+         <change n="7" isodate="2026-12-22">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Corrected during review: Set the repeats and endings (P0004)</p>
+            </changeDesc>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="music-1">
@@ -3045,7 +3053,7 @@
                      </measure>
                   </ending>
                   <ending xml:id="section-1-1-ending-2" n="2" label="2.">
-                     <measure xml:id="measure-18" n="17" left="rptstart" facs="#zone-2-7" right="dbl">
+                     <measure xml:id="measure-18" n="17" facs="#zone-2-7" right="dbl">
                         <staff xml:id="srq07od" n="1" resp="#app-uploaded-encoding">
                            <layer xml:id="lkotala" n="1">
                               <note xml:id="npskzb8" dur="4" oct="6" pname="d" stem.dir="down" />
