@@ -5,3 +5,15 @@ P0002,,sources/piece-01/score.mei,encoding-align,,,P0001
 P0002,S0001,sources/piece-01/score.mei,encoding-align,,,
 P0003,,sources/piece-01/score.mei,segmentation,,,P0002
 P0003,S0001,sources/piece-01/score.mei,segmentation,,,
+P0004,,sources/piece-01/score.mei,repeats-section-1-1,,,P0003
+P0004,S0001,sources/piece-01/score.mei,repeats-section-1-1,,,
+P0005,,sources/piece-01/score.mei,repeats-section-1-2,,,P0003
+P0005,S0001,sources/piece-01/score.mei,repeats-section-1-2,,,
+P0006,,sources/piece-01/score.mei,scoredef-section-1-1,,,P0003
+P0006,S0001,sources/piece-01/score.mei,scoredef-section-1-1,,,
+P0007,,sources/piece-01/score.mei,scoredef-section-1-2,,,P0006
+P0007,S0001,sources/piece-01/score.mei,scoredef-section-1-2,,,
+T0001,,sources/piece-01/score.mei,segment-section-1-1,,,P0004 P0006
+T0001,S0001,sources/piece-01/score.mei,segment-section-1-1,,,
+T0002,,sources/piece-01/score.mei,segment-section-1-2,,,P0005 P0007
+T0002,S0001,sources/piece-01/score.mei,segment-section-1-2,,,
