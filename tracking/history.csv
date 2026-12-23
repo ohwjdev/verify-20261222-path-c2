@@ -49,3 +49,4 @@ timestamp,task_id,subtask_id,user_id,action,outcome,detail,command,version,input
 2026-12-23T11:14:36.571Z,P0002,,297915765,submit_comment,accepted,comment,campaign.submitComment,1,"{""task_id"":""P0002"",""subtask_id"":"""",""kind"":""comment"",""parent_id"":""""}",48
 2026-12-23T11:16:29.240Z,P0002,,297915765,resolve_comment,accepted,comment,campaign.resolveComment,1,"{""comment_id"":""b27d18c2""}",49
 2026-12-23T11:17:28.184Z,P0002,,297915765,submit_comment,accepted,comment,campaign.submitComment,1,"{""task_id"":""P0002"",""subtask_id"":"""",""kind"":""comment"",""parent_id"":""""}",50
+2026-12-23T11:18:22.924Z,P0002,,297915765,resolve_comment,accepted,comment,campaign.resolveComment,1,"{""comment_id"":""41e4a13a""}",51
