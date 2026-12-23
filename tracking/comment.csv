@@ -2,4 +2,4 @@ comment_id,task_id,subtask_id,kind,page,measure_start,measure_end,author_id,time
 59e87c6c,P0003,S0001,fail,1,,,297915765,2026-12-22T11:47:46.276Z,true,,Test: please check the start of the second section.,
 bf3511c6,P0004,S0001,fail,1,,,297915765,2026-12-22T11:54:00.282Z,true,,Measure 17 has no repeat start.,
 f067b03a,T0001,S0001,fail,1,3,,297915765,2026-12-22T12:12:01.792Z,true,,Test: please check the slur in measure 3.,
-b27d18c2,P0002,,comment,2,17,17,297915765,2026-12-23T11:14:15Z,,,Test: comment on a selected measure in the alignment.,
+b27d18c2,P0002,,comment,2,17,17,297915765,2026-12-23T11:14:15Z,true,,Test: comment on a selected measure in the alignment.,
